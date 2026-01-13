@@ -4,13 +4,16 @@ description: 'Simple llama cpp inference service'
 container_image: 'saicoder/llamacpp'
 parameters:
     - name: HF_MODEL_REPO
-      kind: String
+      spec:
+        kind: String
       default_value: 'unsloth/LFM2-2.6B-Exp-GGUF'
     - name: HF_MODEL_FILE
-      kind: String
+      spec:
+        kind: String
       default_value: 'LFM2-2.6B-Exp-Q4_K_M.gguf'
     - name: HF_TOKEN
-      kind: String
+      spec:
+        kind: String
 
 endpoints:
     - name: example-api
